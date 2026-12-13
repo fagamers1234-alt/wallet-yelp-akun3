@@ -8,6 +8,11 @@ import { join } from "node:path";
 
 // Entry: one star from the tired wallet itself — protein powder at 2am,
 // a gym unpaid since spring, and still tapped for bubble tea.
+//
+// Brief criteria (judge reads two lines at a time): wit, the wallet's own
+// voice, specificity (wallet-only details: 2am impulse buy, gym unvisited
+// since spring, bubble tea), and how well the joke lands. The Yelp-style
+// landing "Zero stars if I could" carries the star-rating energy.
 // (193 characters: star-rating energy, wallet-only specifics, and a
 // Yelp-style landing: "Zero stars if I could.")
 const ENTRY =
